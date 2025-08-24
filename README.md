@@ -31,7 +31,8 @@ Make sure you have the following installed:
 3. npm
 
 INSTALLATION
-Clone the repository: git clone https://github.com/my_username/todo-solidity-app.git
+Clone the repository:
+git clone https://github.com/Alphaboy20023/todo-solidity-app.git
 cd todo-solidity-app
 
 INSTALL DEPENDENCIES: npm install
